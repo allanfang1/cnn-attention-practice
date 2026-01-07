@@ -13,7 +13,8 @@ CNN experiments on FashionMNIST comparing a baseline CNN, a Squeeze-and-Excitati
 - CNN_Attn: Applies nn.MultiheadAttention after each conv to perform channel attention
 
 ## Results after 15 epochs:
+Improvements of SE is smaller on such small datasets (see paper). Attention mechanisms are more effective on large-scale data and higher-level latent representations (long-range dependencies that local convolutions cannot see).
 - CNN_Base: 91.39%
 - CNN_SE: 90.12%
 - CNN_Attn: 90.41%
-On small datasets, the improvement of SE is smaller than on large datasets such as ImageNet (see paper). Attention mechanisms are more effective on large-scale data and higher-level latent representations (long-range dependencies that local convolutions cannot see).
+
